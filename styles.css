@@ -1,0 +1,293 @@
+/* =========================== */
+/*         GLOBAL RESET        */
+/* =========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif;
+}
+
+body {
+    background-image: url('assets/background/all.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+}
+
+/* =========================== */
+/*        NAVIGATION BAR       */
+/* =========================== */
+.navbar {
+    width: 100%;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent dark overlay */
+    z-index: 999;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-left img {
+    height: 50px;  /* Smaller logo size */
+}
+
+.nav-title {
+    color: #ffdc5a;
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+.nav-center a {
+    margin: 0 18px;
+    text-decoration: none;
+    color: white;
+    letter-spacing: 3px;
+    font-size: 18px;
+}
+
+.nav-center a:hover {
+    color: #ffd6e8;
+    transition: 0.3s;
+}
+
+.book-btn {
+    background-color: #f08bb6;
+    padding: 10px 25px;
+    color: white;
+    border-radius: 10px;
+    letter-spacing: 2px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+}
+
+.book-btn:hover {
+    background-color: #ffaccf;
+}
+
+/* =========================== */
+/*        MAIN PAGE CONTENT    */
+/* =========================== */
+.page-header {
+    padding-top: 120px;  /* Adjusts for the fixed navbar */
+    text-align: center;
+    color: white;
+}
+
+.page-title {
+    font-size: 80px;
+    letter-spacing: 8px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.page-subtext {
+    font-size: 25px;
+    letter-spacing: 2px;
+    line-height: 1.6;
+    width: 70%;
+    margin: 20px auto;
+}
+
+/* =========================== */
+/*      FAQ SECTION STYLING    */
+/* =========================== */
+.faq-section {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin-top: 60px;
+}
+
+.faq-description {
+    font-size: 20px;
+    margin-bottom: 30px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.faq-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.faq-btn {
+    background-color: rgba(0, 0, 0, 0.35);
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 20px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.faq-btn:hover {
+    background-color: rgba(0, 0, 0, 0.55);
+}
+
+/* =========================== */
+/*      REVIEW SECTION STYLING  */
+/* =========================== */
+.reviews-section {
+    padding: 50px 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin-top: 60px;
+    text-align: center;
+}
+
+.review-item {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 15px;
+    width: 80%;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.review-item strong {
+    font-weight: bold;
+    color: #ffd6e8;
+}
+
+/* =========================== */
+/*      RESPONSIVE DESIGN      */
+/* =========================== */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 30px;
+    }
+
+    .nav-title {
+        font-size: 22px;
+    }
+
+    .nav-center a {
+        font-size: 16px;
+    }
+
+    .page-title {
+        font-size: 60px;
+    }
+
+    .page-subtext {
+        font-size: 20px;
+        width: 90%;
+    }
+
+    .book-btn {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+
+    .faq-btn {
+        font-size: 16px;
+        padding: 12px 30px;
+    }
+
+    .review-item {
+        width: 90%;
+        font-size: 16px;
+    }
+}
+/* =========================== */
+/*        MAIN PAGE CONTENT    */
+/* =========================== */
+.page-header {
+    padding-top: 120px;  /* Adjusts for the fixed navbar */
+    text-align: center;
+    color: white;
+}
+
+.page-title {
+    font-size: 80px;
+    letter-spacing: 8px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* =========================== */
+/*       Make the subtitle inline */
+.page-subtext {
+    font-size: 25px;
+    letter-spacing: 2px;
+    line-height: 1.6;
+    width: 100%;  /* Ensure it takes full width */
+    margin: 20px auto;
+    display: inline;  /* Makes it one line */
+    white-space: nowrap;  /* Prevents it from wrapping to a new line */
+}
+
+.page-subtext::after {
+    content: '';  
+    display: block;
+    margin-top: 50px;  /* Increase space before the FAQ section */
+}
+
+/* =========================== */
+/*      FAQ SECTION STYLING    */
+/* =========================== */
+.faq-section {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.1);
+    margin-top: 80px; /* Adjusted spacing for larger space */
+}
+/* FAQ Modal Styles */
+.faq-modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.7); /* Semi-transparent overlay */
+}
+
+.faq-modal-content {
+    background-color: rgba(255, 255, 255, 0.95);
+    color: black;
+    margin: 10% auto;
+    padding: 30px;
+    border-radius: 15px;
+    width: 80%;
+    max-width: 700px;
+    position: relative;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.faq-close {
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    color: #333;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.faq-close:hover {
+    color: #f08bb6;
+}
+
+.faq-modal-content h3 {
+    color: #f08bb6;
+    margin-bottom: 15px;
+}
